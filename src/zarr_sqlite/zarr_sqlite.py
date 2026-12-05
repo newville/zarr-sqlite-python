@@ -282,7 +282,7 @@ class SQLiteStore(Store):
         try:
             if self._conn is not None:
                 await self._conn.close()
-        except AttributeError, RuntimeError:
+        except (AttributeError, RuntimeError):
             pass
 
     @override
